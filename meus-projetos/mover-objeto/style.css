@@ -1,0 +1,27 @@
+        #objeto {
+            width: 100px;
+            height: 100px;
+
+            background-color: #3498db;
+            color: white;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 8px;
+            cursor: grab; 
+
+            position: absolute;
+
+            top: 50px;
+            left: 50px;
+
+            user-select: none;
+            /* Evita a seleção de texto ao arrastar */
+        }
+
+        #objeto:active {
+            cursor: grabbing; 
+            background-color: #2980b9;
+        }

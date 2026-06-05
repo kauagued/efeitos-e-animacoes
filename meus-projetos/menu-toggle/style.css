@@ -1,0 +1,60 @@
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button{
+    width: 300px;
+    height: 300px;
+    border: 4px solid #ccc;
+    border-radius: 20px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.linha{
+    width: 200px;
+    height: 10px;
+    background-color: #ccc;
+    display: block;
+    margin: 30px auto;
+    position: relative;
+    transform-origin: center;
+    transition: all .5s ease;
+}
+button.ativar:hover {
+    border: 4px solid red;
+    filter: drop-shadow(0px 0px 14px red);
+
+    transition: all 1.8s ease;
+    animation: tilt-n-move-shaking 0.4s infinite;
+}
+
+button:hover .linha{
+    background-color: #424242;
+}
+
+button.ativar .linha:nth-child(1){
+    transform:  translateY(36px) rotate(-45deg);
+    background-color: red;
+}
+
+button.ativar .linha:nth-child(2){
+    width: 0;
+}
+
+button.ativar .linha:nth-child(3){
+    transform: translateY(-36px) rotate(45deg);
+    background-color: red;
+}
+
+@keyframes tilt-n-move-shaking {
+  0% { transform: translate(0, 0) rotate(0deg); }
+  25% { transform: translate(4px, 4px) rotate(4deg); }
+  50% { transform: translate(0, 0) rotate(0eg); }
+  75% { transform: translate(-4px, 4px) rotate(-4deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
+}
