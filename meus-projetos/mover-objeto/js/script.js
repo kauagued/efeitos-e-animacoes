@@ -27,4 +27,4 @@
 
                 console.log(`Objeto parado em: Top ${objeto.style.top}, Left ${objeto.style.left}`);
             }
-        });
+        });  
